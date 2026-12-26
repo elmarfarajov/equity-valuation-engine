@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Equity Valuation Engine: automated DCF with Monte Carlo risk analysis and comparable-company analysis"
+authors:
+  - family-names: Farajov
+    given-names: Elmar
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/elmarfarajov/equity-valuation-engine"
